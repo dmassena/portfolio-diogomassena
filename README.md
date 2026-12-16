@@ -1,2 +1,2 @@
-# portfolio-diogomassena
+# diogomassena
 Diogo Massena portfolio
